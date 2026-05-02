@@ -15,7 +15,7 @@ st.info("This dashboard uses government DBT data to analyze state-level fund tra
 def load_data():
     # MAKE SURE THIS FILENAME MATCHES YOUR FILE EXACTLY
     file_name = 'DBT State Wise_Sample_Data.csv' 
-    df = pd.read_csv('DBT State wise_sample_Data.csv')
+    df = pd.read_csv('DBT State Wise_Sample_Data.csv')
     
     
     # FIX: Create the 'year' column that was missing
